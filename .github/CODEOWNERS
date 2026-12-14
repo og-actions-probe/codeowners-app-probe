@@ -1,0 +1,6 @@
+/a.txt @og-actions-probe/bot-release
+/b.txt @github-actions[bot]
+/c.txt @dependabot[bot]
+/d.txt @og-actions-probe/probe-reviewers
+/e.txt @bfelaco
+/f.txt @og-actions-probe/does-not-exist
